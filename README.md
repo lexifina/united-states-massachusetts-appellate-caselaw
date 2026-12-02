@@ -1,6 +1,6 @@
 # US case law: The intermediate appellate courts of Massachusetts
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Massachusetts, United States, which global-law reads at `united-states/massachusetts-appellate/caselaw/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the case law of the intermediate appellate courts of Massachusetts, United States, which global-law reads at `united-states/massachusetts/appellate/caselaw/`.
 
 Every published opinion of the intermediate appellate courts of Massachusetts in the Caselaw Access Project, as a git history: one file per decision, one commit
 per decision, dated the day it was decided. 20,578 decisions from 1934-11-30 to the end of the source (Mass. App. Ct., Mass. App. Div., N.E.3d, Mass. App. Dec., Mass. App. Div., Mass. Supp.).
